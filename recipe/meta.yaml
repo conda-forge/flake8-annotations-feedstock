@@ -1,5 +1,5 @@
 {% set name = "flake8-annotations" %}
-{% set version = "3.2.0" %}
+{% set version = "3.3.2" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/flake8_annotations-{{ version }}.tar.gz
-  sha256: 71b52ec85a4ec82a10edfad497fe2b390609c95b2ad7d61cc94704bc88a498a0
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/flake8_annotations-{{ version }}.tar.gz
+  sha256: d9e4c3f344e4184fa5b53716c7c0fd6718f3d70f6b8c8e525f27bd31f2874f78
 
 build:
   noarch: python
